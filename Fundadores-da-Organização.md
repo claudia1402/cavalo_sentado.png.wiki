@@ -11,7 +11,7 @@
 </div>
 
 ## Joyce Cui
-><img src="https://user-images.githubusercontent.com/82891214/156861362-cb60c0cc-061c-4143-97a3-5aa0791ce020.png" width="200" height="200">
+><img src="https://media.discordapp.net/attachments/751060298286366761/949477586591961108/download20220305222445.png" width="200" height="200">
 <div align = "justify">
 21 anos de idade, estudante de Ciência da Computação, quarto semestre, na Universidade Presbiteriana Mackenzie. Participante da bolsa de pesquisa da FAU. 
 Participei na feira de ciência e fui monitora no ensino médio. Esse curso é meu primeiro contato com a área de computação, por enquanto estou interessada na área de VR e front-end. No meu tempo livre, gosto de assistir anime, ler mangá e jogar jogo com meus amigos.
