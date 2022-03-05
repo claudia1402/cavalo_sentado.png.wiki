@@ -1,5 +1,5 @@
 ## Claudia Fiorentino Andrade
-><img src="https://user-images.githubusercontent.com/82891214/156860745-cb8a2e45-ca73-479e-a095-8e153bebceeb.png"  width="300" height="300">
+><img src="https://user-images.githubusercontent.com/82891214/156860745-cb8a2e45-ca73-479e-a095-8e153bebceeb.png"  width="250" height="250">
 
 20 anos de idade, estudante de Ciência da Computação, quarto Semestre, na Universidade Presbiteriana Mackenzie. Aluna da Apple Developer Academy | Mackenzie. 
 
