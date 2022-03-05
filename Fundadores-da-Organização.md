@@ -1,13 +1,16 @@
-Welcome and have a seat!
-Your horse can have one too, it's greatly recomended :)
+# Claudia Fiorentino Andrade
+>![image](https://user-images.githubusercontent.com/82891214/156860745-cb8a2e45-ca73-479e-a095-8e153bebceeb.png)
 
-We are the team working on the cavalo_sentado.png which is caring to make the workflow of your project agile as a horse, and calm as a man sitting next to a fireplace in a rainy night with a tea.
+20 anos de idade, estudante de Ciência da Computação, quarto Semestre, na Universidade Presbiteriana Mackenzie. Aluna da Apple Developer Academy | Mackenzie. 
 
-We are called:
+## João Victor Ferreira Pimenta
+>![image](https://user-images.githubusercontent.com/82891214/156860971-8b5f8b86-ce3d-4b95-ad5e-cce080a66ae8.png)
 
-Claudia Fiorentino Andrade
-João Victor Ferreira Pimenta
-Joyce Cui
-Ryan Marco Andrade dos Santos
+21 anos de idade, estudante de Ciência da Computação, quarto semestre, na Universidade Presbiteriana Mackenzie. Aluno da Apple Developer Academy | Mackenzie. Instrutor de Kung Fu por 2 anos e aluno 5 anos. Em 2020 começou a fazer livestreams na Twitch buscando interagir em ambientes virtuais devido a pandemia. Aos tempos livres trabalha com programas audiovisuais, como Photoshop, Illustrator, After Effects e Adobe Premiere. Jogo favorito: The Last of Us.
 
-And we would be pleased to help on your most difficulties tasks;
+## Joyce Cui
+>![image](https://user-images.githubusercontent.com/82891214/156861008-0dac2d1e-a040-40ba-9e52-2ab8d8a9b582.png)
+
+
+## Ryan Marco Andrade dos Santos
+>![image](https://user-images.githubusercontent.com/82891214/156861037-7cffa5ff-1b4a-4062-9925-912cc8227654.png)
