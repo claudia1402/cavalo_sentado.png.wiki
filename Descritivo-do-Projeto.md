@@ -10,4 +10,4 @@ Por meio do nosso aplicativo, você poderá reservar uma sala de nosso estabelec
 
 Caso precisem de alguma bebida ou comida para continuar com o show, apenas entrem no app e peçam pelo cardápio virtual que antes da próxima música seu pedido estará batendo na porta da sala.
 
-Além disso, na hora da cantoria, é possível alterar a playlist com total liberdade: todos presentes no rolê poderão selecionar a música que desejam e adiciona-la na lista de canções pelo próprio aplicativo, sendo capazes de editar ou remover sua escolha caso mudem de ideia. Tudo isto para manter um clima agradável e proporcionar mais momentos de interação entre você e seus colegas.
+Além disso, na hora da cantoria, é possível alterar a playlist com total liberdade: todos presentes no rolê poderão selecionar a música que desejam e adicioná-la na lista de canções pelo próprio aplicativo, permitindo assim editar ou remover sua escolha caso mudem de ideia. Tudo isto para manter um clima agradável e proporcionar mais momentos de interação entre você e seus colegas.
