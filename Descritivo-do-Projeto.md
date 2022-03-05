@@ -1,7 +1,7 @@
 ## Nosso objetivo
-CavaloKê é um projeto iniciado pela CSP-S/A que busca propor, acomodar e aprimorar a experiência de um encontro entre amigos. Queremos que todos tenham a diversão garantida ao cantar sua música preferida ou ao assistir seu colega desafinar no refrão de novo e de novo.
+Cavalokê é um projeto iniciado pela CSP-S/A que busca propor, acomodar e aprimorar a experiência de um encontro entre amigos. Queremos que todos tenham a diversão garantida ao cantar sua música preferida ou ao assistir seu colega desafinar no refrão de novo e de novo.
 
-Desejamos que você, cliente, agende o local e aproveite cada segundo sem precisar se preocupar com o pagamento ou questões burocráticas durante o Happy Hour com seu chefe e se sinta livre para curtir cada momento no CavaloKê.
+Desejamos que você, cliente, agende o local e aproveite cada segundo sem precisar se preocupar com o pagamento ou questões burocráticas durante o Happy Hour com seu chefe e se sinta livre para curtir cada momento no Cavalokê.
 
 ***
 
