@@ -9,3 +9,5 @@ Desejamos que você, cliente, agende o local e aproveite cada segundo sem precis
 Por meio do nosso aplicativo, você poderá reservar uma sala de nosso estabelecimento apenas marcando a data, horário, número de pessoas e alguma informação para o identificarmos. Após isso, já será feito o pagamento e no dia marcado sua turma poderá ficar tranquila como um cavalo sentado. 
 
 Caso precisem de alguma bebida ou comida para continuar com o show, apenas entrem no app e peçam pelo cardápio virtual que antes da próxima música seu pedido estará batendo na porta da sala.
+
+Além disso, na hora da cantoria, é possível alterar a playlist com total liberdade e dificuldades. Tudo isto para manter um clima agradável e proporcionar mais momentos de interação entre você e seus colegas.
