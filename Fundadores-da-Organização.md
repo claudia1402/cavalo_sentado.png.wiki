@@ -21,5 +21,5 @@ Participei na feira de ciência e fui monitora no ensino médio. Esse curso é m
 ><img src="https://user-images.githubusercontent.com/82891214/156861037-7cffa5ff-1b4a-4062-9925-912cc8227654.png" width="200" height="200">
 <div align = "justify">
 Entusiasta acerca da Realidade Virtual e Aumentada e aspirante a cientista, Ryan tem 19 anos de idade e está cursando Ciência da Computação; e, para uma abordagem mais técnica, tem conhecimentos de python, C/C++, HTML5, CSS e Shell. Atualmente, envolvendo-se com projeto de Iniciação Científica, estágio, monitoria e a ALEMack, para a qual redige textos esporadicamente. Fora do meio acadêmico, é um amante de RPG de mesa, jogos de videogame, filmes datados, bons livros e músicas psicodélicas do último século, as quais são sua inspiração para se tornar guitarrista.
-Segue o mantra presente no título de sua obra favorita: _Shine on You Crazy Diamond_.
+Segue o mantra presente no título de sua obra favorita: __Shine on You Crazy Diamond__.
 </div>
