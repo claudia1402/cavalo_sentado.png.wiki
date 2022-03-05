@@ -9,7 +9,7 @@
 21 anos de idade, estudante de Ciência da Computação, quarto semestre, na Universidade Presbiteriana Mackenzie. Aluno da Apple Developer Academy | Mackenzie. Instrutor de Kung Fu por 2 anos e aluno 5 anos. Em 2020 começou a fazer livestreams na Twitch buscando interagir em ambientes virtuais devido a pandemia. Aos tempos livres trabalha com programas audiovisuais, como Photoshop, Illustrator, After Effects e Adobe Premiere. Jogo favorito: The Last of Us.
 
 ## Joyce Cui
->![image](https://user-images.githubusercontent.com/82891214/156861008-0dac2d1e-a040-40ba-9e52-2ab8d8a9b582.png)
+>![image](https://user-images.githubusercontent.com/82891214/156861362-cb60c0cc-061c-4143-97a3-5aa0791ce020.png)
 
 
 ## Ryan Marco Andrade dos Santos
