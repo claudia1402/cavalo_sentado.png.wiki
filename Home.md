@@ -4,4 +4,4 @@
 </div>
 <br/>
 Olá, meus cantores : ) <br/>
-Seja bem vindo a wiki do projeto Cavalokê! Acesse a sidebar das páginas para ver mais informações sobre o projeto!
+Sejam bem vindos a wiki do projeto Cavalokê! Acesse a sidebar das páginas para ver mais informações sobre o projeto!
