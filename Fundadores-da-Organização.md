@@ -7,7 +7,7 @@
 ## João Victor Ferreira Pimenta
 ><img src="https://user-images.githubusercontent.com/82891214/156860971-8b5f8b86-ce3d-4b95-ad5e-cce080a66ae8.png" width="200" height="200">
 <div align = "justify">
-21 anos de idade, estudante de Ciência da Computação, quarto semestre, na Universidade Presbiteriana Mackenzie. Aluno da Apple Developer Academy | Mackenzie. Instrutor de Kung Fu por 2 anos e aluno 5 anos. Em 2020 começou a fazer livestreams na Twitch buscando interagir em ambientes virtuais devido a pandemia. Aos tempos livres trabalha com programas audiovisuais, como Photoshop, Illustrator, After Effects e Adobe Premiere. Jogo favorito: The Last of Us.
+21 anos de idade, estudante de Ciência da Computação, quarto semestre, na Universidade Presbiteriana Mackenzie. Aluno da Apple Developer Academy | Mackenzie. Instrutor de Kung Fu por 2 anos e aluno há 5 anos. Em 2020 comecei a fazer livestreams na Twitch buscando interagir em ambientes virtuais devido a pandemia. Aos tempos livres trabalho com programas audiovisuais, como Photoshop, Illustrator, After Effects e Adobe Premiere. Jogo favorito: The Last of Us. Mangás e animes me atraem como água gelada no verão.
 </div>
 
 ## Joyce Cui
