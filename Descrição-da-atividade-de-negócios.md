@@ -1,7 +1,7 @@
-
+##Descrição da atividade de negócios
 <div align=justify>
 <details>
-<summary><b>Acesso</b></summary>
+##<summary><b>Acesso</b></summary>
 Quanto ao acesso, o funcionário gerente do Cavalokê poderá realizar seu cadastro, acessar e editar dados, além de poder adicionar outros funcionários.  Os clientes criarão cadastros em ambiente diferente dos funcionários, preencher dados, editá-los, realizar login e adicionar métodos de pagamento.
 </details>
 
