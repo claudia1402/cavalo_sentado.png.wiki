@@ -1,1 +1,1 @@
-**Descrição da atividade de negócio:** 
+**Descrição da atividade de negócio** 
