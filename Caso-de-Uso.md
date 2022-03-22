@@ -1,9 +1,8 @@
 # Caso de Uso
 <img width="1911" alt="Untitled (2)" src="https://user-images.githubusercontent.com/74517849/159104029-e8232c77-bbf1-4458-9fc0-6a4904fb8ca5.png" width="400" height="900">
 
-</br>
-
 # Dicionário de Dados
+
 ![image](https://user-images.githubusercontent.com/74800062/159401552-f443b627-f322-429c-a534-560c8340756b.png)
 
 ![image](https://user-images.githubusercontent.com/74800062/159401747-67d656c0-ad55-47c8-816b-6ba38307aaa7.png)
