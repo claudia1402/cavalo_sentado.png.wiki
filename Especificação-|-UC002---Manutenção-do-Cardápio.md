@@ -14,10 +14,10 @@ João Victor Ferreira Pimenta
 ***
 **Fluxo Principal**
 
->| Ações do ator | Ações do sistema |
->| --- | --- |
->| 1. Acessa a área de manutenção do cardápio | 2. Disponibiliza as modificações que podem ser feitas |
->| 3. Termina as modificações que deseja | 4. Confirma e atualiza o cardápio |
+| Ações do ator | Ações do sistema |
+| --- | --- |
+| 1. Acessa a área de manutenção do cardápio | 2. Disponibiliza as modificações que podem ser feitas |
+| 3. Termina as modificações que deseja | 4. Confirma e atualiza o cardápio |
 ***
 **Fluxo alternativo**
 
