@@ -1,4 +1,4 @@
-Nome: Ryan Marco Andrade dos Santos
+By: Ryan Marco Andrade dos Santos
 
 | Identificador | UC004 |
 | --- | --- |
