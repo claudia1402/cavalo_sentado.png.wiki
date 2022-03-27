@@ -1,4 +1,4 @@
-Nome: Ryan Marco Andrade dos Santos - TIA: 42080223
+Nome: Ryan Marco Andrade dos Santos
 
 | Identificador | UC004 |
 | --- | --- |
