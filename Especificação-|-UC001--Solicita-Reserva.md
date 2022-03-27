@@ -1,4 +1,4 @@
-Nome: Claudia Fiorentino Andrade
+Claudia Fiorentino Andrade
 ***
 ### **Casos de Solicita Reserva - Visão do Cliente**
 
