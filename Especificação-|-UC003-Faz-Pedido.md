@@ -1,5 +1,3 @@
-Especificação de Faz Pedido
-
 Nome: Joyce Cui - TIA: 42017157
 ***
 
@@ -31,30 +29,30 @@ Nome: Joyce Cui - TIA: 42017157
 
 Fluxo Alternativo - Passo 2 - Falha de exibição do cardápio
 
- | Ações do ator | Ações do sistema |
- | --- | --- |
- |  | 2. Cardápio em manutenção |
+> | Ações do ator | Ações do sistema |
+> | --- | --- |
+> |  | 2. Cardápio em manutenção |
 
 Fluxo Alternativo - Passo 4 - Falha na inserção do pedido
 
-| Ações do ator | Ações do sistema |
-| --- | --- |
-|  | 3. Sistema informa que o pedido está adicionado <br> 4. Alterar quantidade do pedido <br> 5. Sistema continua no passo 5|
+> | Ações do ator | Ações do sistema |
+> | --- | --- |
+> |  | 3. Sistema informa que o pedido está adicionado <br> 4. Alterar quantidade do pedido <br> 5. Sistema continua no passo 5|
 
 Fluxo Alternativo - Passo 5 - Falha na exibição do pedido
 
-| Ações do ator | Ações do sistema |
-| --- | --- |
-|  | 6. Sistema informa que não há nada adicionado <br> 7. Sistema continua no passo 3|
+> | Ações do ator | Ações do sistema |
+> | --- | --- |
+> |  | 6. Sistema informa que não há nada adicionado <br> 7. Sistema continua no passo 3|
 
 Fluxo Alternativo - Passo 6 - Cancelamento do pedido
 
-| Ações do ator | Ações do sistema |
-| --- | --- |
-| 7. Cliente solicita cancelamento do pedido | 8. Notifica o Atendente|
+> | Ações do ator | Ações do sistema |
+> | --- | --- |
+> | 7. Cliente solicita cancelamento do pedido | 8. Notifica o Atendente|
 
 Fluxo Alternativo - Passo 7 - Falha no envio do pedido para Atendente
 
-| Ações do ator | Ações do sistema |
-| --- | --- |
-|  | 8. Sistema informa falha de envio do pedido <br> 9. Sistema continua no passo 6|
+> | Ações do ator | Ações do sistema |
+> | --- | --- |
+> |  | 8. Sistema informa falha de envio do pedido <br> 9. Sistema continua no passo 6|
