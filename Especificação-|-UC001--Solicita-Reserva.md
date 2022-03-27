@@ -1,4 +1,6 @@
-Nome: Claudia Fiorentino Andrade - TIA: 42005302
+Nome: Claudia Fiorentino Andrade
+***
+### **Casos de Solicita Reserva - Visão do Cliente**
 
 | Identificador | UC001 |
 | --- | --- |
@@ -12,22 +14,25 @@ Nome: Claudia Fiorentino Andrade - TIA: 42005302
 | Pontos de inclusão | Um ponto (verifica disponibilidade) |
 | Pontos de exclusão | Não há |
 
-**Fluxo Principal**
+***
+### **Fluxo Principal**
 
 | Ações do ator | Ações do sistema |
 | --- | --- |
 | 1. Cliente acessa a área de agendamento de reserva | 2. Sistema disponibiliza formulário para agendamento  |
-| 3. Cliente preenche formulário data, hora e sala da reserva, e o submete | 4. Sistema valida e armazena os dados <br/>     5. Sistema atualiza situação do cliente para “aguardando confirmação” |
+| 3. Cliente preenche formulário data, hora e sala da reserva, e o submete | 4. Sistema valida e armazena os dados <br/> 5. Sistema atualiza situação do cliente para “aguardando confirmação” |
 
-**Fluxo alternativo**
+***
+### **Fluxo alternativo**
 
-- Fluxo Alternativo - Passo 4 - Dados inválidos ou não informados
+Fluxo Alternativo - Passo 4 - Dados inválidos ou não informados
 
-| Ações do ator | Ações do sistema |
-| --- | --- |
-|  | 4.  Sistema informa que existem campos do formulário inconsistentes e os marca vermelho       <br/>           5. Sistema continua no passo 3 |
-- Fluxo Alternativo - Passo 4 - Falha ao concluir solicitação de reserva
+> | Ações do ator | Ações do sistema |
+> | --- | --- |
+> |  | 4.  Sistema informa que existem campos do formulário inconsistentes e os marca vermelho <br/> 5. Sistema continua no passo 3 |
 
-| Ações do ator | Ações do sistema |
-| --- | --- |
-|  | 4.  Sistema informa houve um erro ao concluir requerimento da reserva       <br/>               5. Sistema continua no passo 3 |
+Fluxo Alternativo - Passo 4 - Falha ao concluir solicitação de reserva
+
+> | Ações do ator | Ações do sistema |
+> | --- | --- |
+> |  | 4.  Sistema informa houve um erro ao concluir requerimento da reserva <br/> 5. Sistema continua no passo 3 |
