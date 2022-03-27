@@ -12,6 +12,7 @@ By: Ryan Marco Andrade dos Santos
 | Pontos de inclusão | Não há |
 | Pontos de exclusão | Não há |
 
+***
 ## Fluxo Principal
 
 | Ações dos atores | Ações do sistema |
@@ -20,6 +21,7 @@ By: Ryan Marco Andrade dos Santos
 | 3. Adiciona uma música para a lista de reprodução | 4. Cria a playlist e inclui a(s) músicas selecionadas lá ao mesmo tempo que envia a informação para a Máquina de Karaokê. |
 | 5. A Máquina de Karaokê reproduz a(s) música(s). |  |
 
+***
 ## Fluxos alternativos
 
 #### Alterar uma lista de reprodução - Passo 1
