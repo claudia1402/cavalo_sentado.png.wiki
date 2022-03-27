@@ -1,4 +1,5 @@
-Nome: João Victor Ferreira Pimenta - TIA: 42005876
+João Victor Ferreira Pimenta
+***
 | Identificador | UC002 |
 | --- | --- |
 | Nome | Manutenção Cardápio |
