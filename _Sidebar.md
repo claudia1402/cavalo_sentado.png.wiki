@@ -5,6 +5,7 @@
 
 **Representações**
 * [Atividades de negócio](https://github.com/claudia1402/cavalo_sentado.png/wiki/Descrição-da-atividade-de-negócios)
+* [Regras de negócio](https://github.com/claudia1402/cavalo_sentado.png/wiki/Regras-de-negócio)
 * [Fluxograma](https://github.com/claudia1402/cavalo_sentado.png/wiki/Fluxograma-de-Negócio)
 * [Casos de uso](https://github.com/claudia1402/cavalo_sentado.png/wiki/Caso-de-Uso)
 
