@@ -1,1 +1,7 @@
-![image](https://user-images.githubusercontent.com/74517849/160287741-3a4b86d1-260d-45b0-80db-37eeb5f29695.png)
+| Número | Regra de negócio |
+| --- | --- |
+| RN1 | Para realizar uma reserva, é obrigatório criar uma conta de acesso. |
+| RN2 | Para realizar uma reserva, é obrigatório preencher uma forma de pagamento. |
+| RN3 | Caso haja cancelamento após 24 horas da reserva, será cobrada uma taxa de 10% do valor total da reserva. |
+| RN4 | Uma música não pode interferir na outra. |
+| RN5 | Exibição de alimentação disponíveis |
