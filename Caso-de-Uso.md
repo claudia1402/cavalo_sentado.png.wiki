@@ -40,6 +40,7 @@
 ## Configurações de reserva
 | Dado| Tipo | Descrição |
 | --- | --- | --- |
+|Id_sala | Int | Número da sala |
 |Id_solicitador |Int |Código para identificação do solicitador|
 |Nome_solicitador |Varchar | Nome completo do solicitador|
 |Data_reserva |Date | Data de agendamento da reserva|
