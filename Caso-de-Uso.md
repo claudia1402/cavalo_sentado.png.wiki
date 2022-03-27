@@ -37,12 +37,21 @@
 | Pedido | Int | Código do pedido |
 | Valor| Float | Preço do produto |
 ***
-![image](https://user-images.githubusercontent.com/74800062/159401790-51b539d7-339d-4393-b795-ff1c34fe04c6.png)
+## Configurações de reserva
+| Dado| Tipo | Descrição |
+| --- | --- | --- |
+|Id_solicitador |Int |Código para identificação do solicitador|
+|Nome_solicitador |Varchar | Nome completo do solicitador|
+|Data_reserva |Date | Data de agendamento da reserva|
+|horario_reserva| Time |Horário de agendamento da reserva|
+***
+## Configurações de listagem de músicas
+| Dado| Tipo | Descrição |
+| --- | --- | --- |
+|Id_música |Int | Código da música|
+|Nome_música|Varchar|Nome da música|
+|Nome_Artista|Varcha|Nome do Artista|
 
-![image](https://user-images.githubusercontent.com/74800062/159401847-e4867d6a-a501-4762-b72a-cdfedf93c347.png)
 
-![image](https://user-images.githubusercontent.com/74800062/159401891-020ec404-4956-49d0-9450-4c984f4230ac.png)
-
-![image](https://user-images.githubusercontent.com/74800062/159401917-2e129ff1-5545-4e03-8d7c-57d787ab82c7.png)
 
 
