@@ -1,4 +1,4 @@
-Nome: Joyce Cui - TIA: 42017157
+Nome: Joyce Cui
 ***
 
 ### **Casos de Faz Pedido - Visão do Cliente**
