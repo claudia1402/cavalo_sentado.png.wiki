@@ -11,3 +11,6 @@ Nome: Joyce Cui
 
 ***
 ### POV do Atendente
+![image](https://user-images.githubusercontent.com/74800062/161469463-ab12bc80-fc37-4650-85e0-8a91a77456aa.png)
+![image](https://user-images.githubusercontent.com/74800062/161469488-5e3dd484-89ed-4649-ab66-7d0338f083bd.png)
+![image](https://user-images.githubusercontent.com/74800062/161469500-bf73b6f4-0d14-476b-b61c-680e0ddc1621.png)
