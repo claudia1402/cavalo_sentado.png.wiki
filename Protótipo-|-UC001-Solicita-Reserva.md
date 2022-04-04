@@ -2,7 +2,7 @@ Claudia Fiorentino Andrade
 
 ***
 # 1º) Visão do cliente - Lista de reservas 
-> ![image](https://user-images.githubusercontent.com/74517849/161469814-7c1e0c34-275c-45d8-80d5-1665595d63a3.png)
+> ![image](https://user-images.githubusercontent.com/74517849/161470923-aa757e0c-fd9b-4bd2-9bea-3d84b557c72c.png)
 
 # 2º) Visão do cliente - Formulário de agendamento de reservas
 > ![image](https://user-images.githubusercontent.com/74517849/161469859-18471e8a-293d-4dfc-b07d-2c509277074d.png)
