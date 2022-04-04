@@ -17,7 +17,7 @@ By: Ryan Marco Andrade dos Santos
 
 | Ações dos atores | Ações do sistema |
 | --- | --- |
-| 1. Acessa Catálogo de Músicas. | 2. Mostra a lista de músicas disponíveis, com nome, artista, álbum e duração. |
+| 1. Acessa Catálogo de Músicas. | 2. Mostra a lista de músicas disponíveis, com nome, artista e duração. |
 | 3. Adiciona uma música para a lista de reprodução | 4. Cria a playlist e inclui a(s) músicas selecionadas lá ao mesmo tempo que envia a informação para a Máquina de Karaokê. |
 | 5. A Máquina de Karaokê reproduz a(s) música(s). |  |
 
