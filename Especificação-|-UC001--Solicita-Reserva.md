@@ -20,7 +20,7 @@ Claudia Fiorentino Andrade
 | Ações do ator | Ações do sistema |
 | --- | --- |
 | 1. Cliente acessa a área de agendamento de reserva | 2. Sistema disponibiliza formulário para agendamento  |
-| 3. Cliente preenche formulário data, hora e sala da reserva, e o submete | 4. Sistema valida e armazena os dados <br/> 5. Sistema atualiza situação do cliente para “aguardando confirmação” |
+| 3. Cliente preenche formulário data, hora e sala da reserva, e o submete | 4. Sistema valida e armazena os dados <br/> 5.Sistema notifica gerente do agendamento <br/> 6. Sistema atualiza situação do cliente para “aguardando confirmação” |
 
 ***
 ### **Fluxo alternativo**
