@@ -29,7 +29,7 @@ Alterar uma lista de reprodução - Passo 1
 > | Ações do ator | Ações do sistema |
 > | --- | --- |
 > | 1. Acessa a lista de reprodução | 2. Apresenta todas as músicas a serem reproduzidas na ordem |
-> | 3. Permuta as músicas ou remove da lista | 4. Atualiza a lista com sua nova organização e retorna no Passo  |
+> | 3. Permuta as músicas ou remove da lista | 4. Atualiza a lista com sua nova organização  |
 
 Não há músicas a serem tocadas - Passo 5
 
