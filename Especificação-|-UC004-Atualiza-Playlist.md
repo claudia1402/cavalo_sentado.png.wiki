@@ -19,21 +19,30 @@ By: Ryan Marco Andrade dos Santos
 | --- | --- |
 | 1. Acessa Catálogo de Músicas. | 2. Mostra a lista de músicas disponíveis, com nome, artista e duração. |
 | 3. Adiciona uma música para a lista de reprodução | 4. Cria a playlist e incluindo a(s) música(s) selecionada(s) |
-| 5. O software mostra indica a música que está tocando e a lista de reprodução |  |
+| 5. O software mostra e indica a música que está tocando e a lista de reprodução |  |
 
 ***
 ## Fluxos alternativos
 
-Alterar uma lista de reprodução - Passo 1
+Alterar uma lista de reprodução - Passo 5
 
 > | Ações do ator | Ações do sistema |
 > | --- | --- |
 > | 1. Acessa a lista de reprodução | 2. Apresenta todas as músicas a serem reproduzidas na ordem |
-> | 3. Permuta as músicas ou remove da lista | 4. Atualiza a lista com sua nova organização  |
+> | 3. Permuta as músicas ou remove da lista | 4. Pergunta se o usuário tem certeza das alterações |
+> | 5. Valida a permuta ou remoção | 6. Realiza a modificação necessária |
+> |  | 7. Retorna ao Passo 5 |
 
 Não há músicas a serem tocadas - Passo 5
 
 > | Ações do ator | Ações do sistema |
 > | --- | --- |
 > |  | 5. O sistema informa que não há músicas a serem reproduzidas |
-> |  | 6. retorna ao Passo 2. |
+> |  | 6. retorna ao Passo 2 |
+
+Busca por gênero musical - Passo 2
+
+> |Ações do ator| Ações do sistema|
+> | --- | --- |
+> | 2. Seleciona a caixa de filtragem | 3. Mostra a lista de músicas disponíveis na ordem, filtradas por determinado gênero musical |
+> |  | 4. retorna ao passo 2 |
