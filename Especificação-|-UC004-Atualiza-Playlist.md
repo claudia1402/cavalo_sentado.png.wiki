@@ -44,5 +44,6 @@ Busca por gênero musical - Passo 2
 
 > |Ações do ator| Ações do sistema|
 > | --- | --- |
-> | 2. Seleciona a caixa de filtragem | 3. Mostra a lista de músicas disponíveis na ordem, filtradas por determinado gênero musical |
-> |  | 4. retorna ao passo 2 |
+> | 2. Seleciona a caixa de filtragem | 3. Apresenta todos os gêneros disponíveis |
+> | 4. Seleciona o gênero desejado | 4. Mostra a lista de músicas disponíveis na ordem, filtradas por determinado gênero musical |
+> |  | 5. retorna ao passo 2 |
