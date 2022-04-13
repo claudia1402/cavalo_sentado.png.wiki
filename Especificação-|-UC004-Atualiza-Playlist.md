@@ -3,7 +3,7 @@ By: Ryan Marco Andrade dos Santos
 | Identificador | UC004 |
 | --- | --- |
 | Nome | Atualiza Playlist |
-| Atores | Principal: Cliente <br> Secundário: M. Karaokê |
+| Atores | Principal: Cliente |
 | Sumário | Permite o Cliente selecionar, adicionar e remover músicas da lista de reprodução, as quais serão tocadas pela Máquina. |
 | Complexidade | Média |
 | Regras de negócio | RN1, RN4 |
@@ -18,8 +18,8 @@ By: Ryan Marco Andrade dos Santos
 | Ações dos atores | Ações do sistema |
 | --- | --- |
 | 1. Acessa Catálogo de Músicas. | 2. Mostra a lista de músicas disponíveis, com nome, artista e duração. |
-| 3. Adiciona uma música para a lista de reprodução | 4. Cria a playlist e incluindo a(s) música(s) selecionada(s) e envia a informação para a Máquina de Karaokê. |
-| 5. A Máquina de Karaokê reproduz a(s) música(s). |  |
+| 3. Adiciona uma música para a lista de reprodução | 4. Cria a playlist e incluindo a(s) música(s) selecionada(s) |
+| 5. O software mostra indica a música que está tocando e a lista de reprodução |  |
 
 ***
 ## Fluxos alternativos
