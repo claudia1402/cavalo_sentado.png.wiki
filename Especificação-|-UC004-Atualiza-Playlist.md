@@ -19,7 +19,7 @@ By: Ryan Marco Andrade dos Santos
 | --- | --- |
 | 1. Solicita Catálogo de Músicas. | 2. Mostra a lista de músicas disponíveis, com nome, artista e duração. |
 | 3. Solicita adição de uma música para a lista de reprodução | 4. Cria a playlist e inclui a(s) música(s) selecionada(s) |
-|  | 5. O software mostra e indica a música que está tocando e a lista de reprodução |
+|  | 5. O software mostra a lista de reprodução e indica a música que está tocando|
 
 ***
 ## Fluxos alternativos
