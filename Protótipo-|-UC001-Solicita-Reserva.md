@@ -12,9 +12,3 @@ Claudia Fiorentino Andrade
 
 # 4º) Visão do cliente - Lista de reservas com status "aguardando confirmação"
 > ![image](https://user-images.githubusercontent.com/74517849/161470004-7e049274-939c-4eb2-8229-258105f09610.png)
-
-# 5º) Visão do gerente - Lista de reservas aguardando mudança de status
-> ![image](https://user-images.githubusercontent.com/74517849/161470208-87196108-8714-4b76-8812-c2ee4f9e33cd.png)
-
-# 6º) Visão do cliente - Lista de reservas com status "reserva confirmada"
-> ![image](https://user-images.githubusercontent.com/74517849/161470101-ad1c7491-6d40-4994-8113-30030c2aa5cf.png)
