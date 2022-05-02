@@ -37,13 +37,13 @@ Fluxo Alternativo - Passo 4 - Inserção de itens
 
 > | Ações do ator | Ações do sistema |
 > | --- | --- |
-> |  | 3. Alterar quantidade do pedido <br> 5. Sistema continua no passo 5|
+> | 3. Alterar quantidade de itens do pedido | 4. Sistema continua no passo 5|
 
 Fluxo Alternativo - Passo 5 - Falha na exibição do pedido
 
 > | Ações do ator | Ações do sistema |
 > | --- | --- |
-> |  | 6. Sistema informa que não há nada adicionado <br> 7. Sistema continua no passo 3|
+> |  | 5. Sistema informa que não há nada adicionado <br> 6. Sistema continua no passo 3|
 
 Fluxo Alternativo - Passo 6 - Cancelamento do pedido
 
@@ -55,4 +55,4 @@ Fluxo Alternativo - Passo 7 - Falha no envio do pedido para Atendente
 
 > | Ações do ator | Ações do sistema |
 > | --- | --- |
-> |  | 8. Sistema informa falha de envio do pedido <br> 9. Sistema continua no passo 6|
+> |  | 9. Sistema informa falha de envio do pedido <br> 10. Sistema continua no passo 6|
