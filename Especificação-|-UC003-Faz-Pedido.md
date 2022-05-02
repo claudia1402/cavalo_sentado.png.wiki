@@ -20,8 +20,8 @@ Nome: Joyce Cui
 
 | Ações do ator | Ações do sistema |
 | --- | --- |
-| 1. Acessa cardápio | 2. Exibe o cardápio |
-| 3. Solicita pedidos | 4. Adiciona pedido no carrinho <br> 5. Exibe o pedido solicitado 
+| 1. Acessa cardápio | 2. Exibe o cardápio de alimentação |
+| 3. Solicita itens do cardápio | 4. Adiciona itens no carrinho <br> 5. Exibe os itens solicitado s
 | 6. Confirma a solicitação | 7. Enviar pedido para Atendente <br> 8. Informa cliente a confirmação de preparo |
 
 ***
@@ -33,11 +33,11 @@ Fluxo Alternativo - Passo 2 - Falha de exibição do cardápio
 > | --- | --- |
 > |  | 2. Cardápio em manutenção |
 
-Fluxo Alternativo - Passo 4 - Falha na inserção do pedido
+Fluxo Alternativo - Passo 4 - Inserção de itens
 
 > | Ações do ator | Ações do sistema |
 > | --- | --- |
-> |  | 3. Sistema informa que o pedido está adicionado <br> 4. Alterar quantidade do pedido <br> 5. Sistema continua no passo 5|
+> |  | 3. Alterar quantidade do pedido <br> 5. Sistema continua no passo 5|
 
 Fluxo Alternativo - Passo 5 - Falha na exibição do pedido
 
