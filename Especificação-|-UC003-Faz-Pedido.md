@@ -21,7 +21,7 @@ Nome: Joyce Cui
 | Ações do ator | Ações do sistema |
 | --- | --- |
 | 1. Acessa cardápio | 2. Exibe o cardápio de alimentação |
-| 3. Solicita itens do cardápio | 4. Adiciona itens no carrinho <br> 5. Exibe os itens solicitado s
+| 3. Solicita itens do cardápio | 4. Adiciona itens no carrinho <br> 5. Exibe os itens solicitados
 | 6. Confirma a solicitação | 7. Enviar pedido para Atendente <br> 8. Informa cliente a confirmação de preparo |
 
 ***
