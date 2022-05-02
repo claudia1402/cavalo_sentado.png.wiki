@@ -7,7 +7,7 @@ Nome: Joyce Cui
 | --- | --- |
 | Nome | Faz Pedido |
 | Atores| Principal: Cliente <br> Secundário: Atendente|
-| Sumário | Permite que o cliente solicite comida ou bebidas do estabelecimento |
+| Sumário | Permite que o cliente solicite comidas ou bebidas do estabelecimento |
 | Complexidade | Baixa |
 | Regras de negócio | RN1, RN5 |
 | Pré-condições | Acesso ao Cardápio  |
