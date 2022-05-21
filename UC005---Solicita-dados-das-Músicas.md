@@ -1,7 +1,7 @@
 By: Ryan Marco Andrade dos Santos
 ***
 
-### **Caso de Uso Estatísticas de Música - Visão do Gerente**
+### **Caso de Uso Solicita dados das Músicas - Visão do Gerente**
 
 | Identificador | UC005 |
 | --- | --- |
