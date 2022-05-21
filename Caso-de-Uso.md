@@ -22,6 +22,15 @@
 | Nome | Varchar | Nome completo do cliente |
 | Data_Nascimento| Date | Data de nascimento do cliente |
 ***
+## Músicas
+| Dado | Tipo | Descrição |
+| --- | --- | --- |
+| Id_música | Int | Código da música |
+| Gênero | Varchar | Gênero a qual a música pertence |
+| Nome_Artista | Varcha | Nome do Artista |
+| Quant_tocada | Int | Quantidade de vezes que a música foi tocada |
+| Frequência | float | Frequência que tal música é escolhida naquela semana em relação às outras |
+***
 ## Configurações de alimentação
 | Dado| Tipo | Descrição |
 | --- | --- | --- |
@@ -45,12 +54,6 @@
 | Nome_música | Varchar | Nome da música |
 | Nome_Artista | Varcha | Nome do Artista |
 ***
-## Músicas
-| Dado | Tipo | Descrição |
-| --- | --- | --- |
-| Id_música | Int | Código da música |
-| Gênero | Varchar | Gênero a qual a música pertence |
-| Quant_tocada | Int | Quantidade de vezes que a música foi tocada |
-| Frequência | float | Frequência que tal música é escolhida naquela semana em relação às outras |
+
 
 
