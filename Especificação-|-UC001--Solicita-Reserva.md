@@ -10,7 +10,7 @@ Claudia Fiorentino Andrade
 | Complexidade | alta |
 | Regras de negócio | RN1,RN2,RN3 |
 | Pré-condições | Formulário de agendamento da reserva exibido |
-| Pós-condições | Informações de agendamento da reserva são armazenadas; Estado de confirmação de reserva registrada. |
+| Pós-condições | Informações de agendamento da reserva são armazenadas; Estado da reserva é alterado. |
 | Pontos de inclusão | Um ponto (verifica disponibilidade) |
 | Pontos de exclusão | Não há |
 
