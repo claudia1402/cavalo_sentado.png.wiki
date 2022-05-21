@@ -1,6 +1,12 @@
 # Diagrama de Classes de Domínio
-***
-# Dicionário
 
+# Dicionário
+Classe Pessoa
+## Funcionário
+| Entidade Pessoa |
+| Atributos | Descrição |
+| --- | --- |
+| aaa | bbb |
+***
 
 
