@@ -21,3 +21,4 @@
 * [Protótipo | UC002 Manutenção do Cardápio](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC002-Manutenção-do-Cardápio)
 * [Protótipo | UC003 Faz Pedido](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC003-Faz-Pedido)
 * [Protótipo | UC004 Atualiza Playlist](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC004-Atualiza-Playlist)
+* [Protótipo | UC005 Solicita dados das Músicas](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC005-Solicita-dados-das-Músicas)
