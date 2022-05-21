@@ -1,1 +1,6 @@
-Diagrama de Classes de Domínio
+# Diagrama de Classes de Domínio
+***
+# Dicionário
+
+
+
