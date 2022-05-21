@@ -8,6 +8,7 @@
 * [Regras de negócio](https://github.com/claudia1402/cavalo_sentado.png/wiki/Regras-de-negócio)
 * [Fluxograma](https://github.com/claudia1402/cavalo_sentado.png/wiki/Fluxograma-de-Negócio)
 * [Casos de uso](https://github.com/claudia1402/cavalo_sentado.png/wiki/Caso-de-Uso)
+* [Diagrama de Classes](https://github.com/claudia1402/cavalo_sentado.png/wiki/Diagrama-de-Classes)
 
 **Especificações**
 * [Especificação | UC001 Solicita Reserva](https://github.com/claudia1402/cavalo_sentado.png/wiki/Especificação-%7C-UC001--Solicita-Reserva)
