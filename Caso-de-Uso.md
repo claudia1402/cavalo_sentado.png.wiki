@@ -22,14 +22,6 @@
 | Nome | Varchar | Nome completo do cliente |
 | Data_Nascimento| Date | Data de nascimento do cliente |
 ***
-## Máquina de karaokê
-| Dado| Tipo | Descrição |
-| --- | --- | --- |
-| Id_música | Int | Código da música |
-| Nome_Música | Varchar | Nome da música |
-| Nome_Cliente | Varchar | Nome de quem vai cantar |
-| Nome_Artista | Varchar | Nome do cantor da música |
-***
 ## Configurações de alimentação
 | Dado| Tipo | Descrição |
 | --- | --- | --- |
