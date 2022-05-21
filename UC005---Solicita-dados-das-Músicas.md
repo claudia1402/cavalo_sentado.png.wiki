@@ -13,7 +13,7 @@ By: Ryan Marco Andrade dos Santos
 | Complexidade | Média |
 | Regras de Negócio | RN6 |
 | Pré-condições | Dados dos últimos 7 dias disponíveis |
-| Pós-condições | Informações são apresentadas ao Gerente com sugestões dos temas mais escolhidos, menos escolhidos, música mais escutada e possíveis tendências para as próximas semanas |
+| Pós-condições | Os dados são apresentadas ao Gerente com sugestões dos temas mais escolhidos, menos escolhidos, música mais escutada e possíveis tendências para as próximas semanas |
 | Pontos de inclusão | Não há |
 | Pontos de exclusão | Não há |
 
