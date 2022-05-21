@@ -5,13 +5,13 @@ By: Ryan Marco Andrade dos Santos
 
 | Identificador | UC005 |
 | --- | --- |
-| Nome | Estatísticas de Música |
+| Nome | Solicita Dados das Músicas |
 | Atores | Principal: Gerente |
 | Sumário | Disponibiliza uma série de dados acerca de cada música presente no catálogo |
 | Complexidade | Média |
 | Regras de Negócio | RN6, RN7 |
 | Pré-condições | Dados dos últimos 7 dias disponíveis |
-| Pós-condições | Os dados são apresentadas ao Gerente com sugestões dos temas mais escolhidos, menos escolhidos, música mais escutada e possíveis tendências para as próximas semanas |
+| Pós-condições | Um arquivo contendo os dados é exportado e enviado ao e-mail do Gerente |
 | Pontos de inclusão | Não há |
 | Pontos de exclusão | Não há |
 
@@ -28,8 +28,9 @@ By: Ryan Marco Andrade dos Santos
 ***
 ### **Fluxos Alternativos**
 
-Fluxo Alternativo - Passo 2 - Os dados ainda não foram calculados
+Fluxo Alternativo 1 - Passo 2 - Os dados da semana ainda não foram calculados
 >| Ações do Ator | Ações do Sistema |
 >| --- | --- |
 >|  | 2. Sistema informa que há pouca integridade nos dados |
->|  | 3. São apresentados os dados brutos sem a opção de exportação |
+>|  | 3. São apresentados os dados da semana anterior |
+>|  | 4. O sistema continua no Passo 5 |
