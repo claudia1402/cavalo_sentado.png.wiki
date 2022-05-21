@@ -1,5 +1,5 @@
 # Caso de Uso
-![image](https://user-images.githubusercontent.com/82891214/169632659-02015f5e-12f5-48f1-a2b0-bc1cefb36963.png)
+![image](https://user-images.githubusercontent.com/82891214/169664462-dd2cbe1b-d987-4a78-bf85-740545782ca9.png)
 
 # Dicionário de Dados
 ## Funcionário
