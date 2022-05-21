@@ -14,6 +14,7 @@
 * [Especificação | UC002 Manutenção do Cardápio](https://github.com/claudia1402/cavalo_sentado.png/wiki/Especificação-%7C-UC002---Manutenção-do-Cardápio)
 * [Especificação | UC003 Faz Pedido](https://github.com/claudia1402/cavalo_sentado.png/wiki/Especificação-%7C-UC003-Faz-Pedido)
 * [Especificação | UC004 Atualiza Playlist](https://github.com/claudia1402/cavalo_sentado.png/wiki/Especificação-%7C-UC004-Atualiza-Playlist)
+* [Especificação | UC005 Estatísticas de Música](https://github.com/claudia1402/cavalo_sentado.png/wiki/UC005---Estatísticas-de-Música)
 
 **Protótipos**
 * [Protótipo | UC001 Solicita Reserva](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC001-Solicita-Reserva)
