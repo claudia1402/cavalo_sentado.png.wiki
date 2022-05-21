@@ -1,4 +1,4 @@
-# Caso de Uso
+# Diagrama de Caso de Uso
 ![image](https://user-images.githubusercontent.com/82891214/169664462-dd2cbe1b-d987-4a78-bf85-740545782ca9.png)
 
 # Dicionário de Dados
