@@ -25,7 +25,7 @@
 ## Músicas
 | Dado | Tipo | Descrição |
 | --- | --- | --- |
-| Id_música | Int | Código da música |
+| Id_música | Int | Mesmo código de música das Configurações de Listagem de Músicas |
 | Gênero | Varchar | Gênero a qual a música pertence |
 | Nome_Artista | Varcha | Nome do Artista |
 | Quant_tocada | Int | Quantidade de vezes que a música foi tocada |
@@ -50,7 +50,7 @@
 ## Configurações de listagem de músicas
 | Dado| Tipo | Descrição |
 | --- | --- | --- |
-| Id_música | Int | Código da música |
+| Id_música | Int | Código de identificação das Músicas |
 | Nome_música | Varchar | Nome da música |
 | Nome_Artista | Varcha | Nome do Artista |
 ***
