@@ -4,6 +4,7 @@
 Classe Pessoa
 ## Funcionário
 | Entidade Pessoa |
+| --- |
 | Atributos | Descrição |
 | --- | --- |
 | aaa | bbb |
