@@ -12,7 +12,7 @@ Claudia Fiorentino Andrade
 | Pré-condições | Formulário de agendamento da reserva exibido |
 | Pós-condições | Informações de agendamento da reserva são armazenadas; Estado da reserva é alterado. |
 | Pontos de inclusão | Um ponto (verifica disponibilidade) |
-| Pontos de exclusão | Não há |
+| Pontos de extensão | Não há |
 
 ***
 ### **Fluxo Principal**
