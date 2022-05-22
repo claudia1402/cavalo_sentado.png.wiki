@@ -5,27 +5,26 @@
 ## Funcionário
 | Dado| Tipo | Descrição |
 | --- | --- | --- |
-| Id | Int | Código de funcionário para identificação |
+| CPF | Int | Código para identificação do funcionário |
 | Nome | Varchar | Nome completo do atendente |
 | Cargo | Varchar | Função (Cozinheiro, Garçom) |
 ***
 ## Gerente
 | Dado| Tipo | Descrição |
 | --- | --- | --- |
-| Id | Int | Código de funcionário para identificação |
+| CPF | Int | Código para identificação do Gerente |
 | Nome | Varchar | Nome completo do atendente |
 ***
 ## Cliente
 | Dado| Tipo | Descrição |
 | --- | --- | --- |
-| RG | Int | Código para identificação do cliente |
+| CPF | Int | Código para identificação do cliente |
 | Nome | Varchar | Nome completo do cliente |
-| Data_Nascimento| Date | Data de nascimento do cliente |
 ***
 ## Músicas
 | Dado | Tipo | Descrição |
 | --- | --- | --- |
-| Id_música | Int | Mesmo código de música das Configurações de Listagem de Músicas |
+| Cod_música | Int | Mesmo código de música das Configurações de Listagem de Músicas |
 | Gênero | Varchar | Gênero a qual a música pertence |
 | Nome_Artista | Varcha | Nome do Artista |
 | Quant_tocada | Int | Quantidade de vezes que a música foi tocada |
