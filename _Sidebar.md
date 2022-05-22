@@ -24,3 +24,4 @@
 * [Protótipo | UC003 Faz Pedido](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC003-Faz-Pedido)
 * [Protótipo | UC004 Atualiza Playlist](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC004-Atualiza-Playlist)
 * [Protótipo | UC005 Solicita dados das Músicas](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC005-Solicita-dados-das-Músicas)
+* [Protótipo | UC006 Controle de Fatura](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC006-Controle-de-Fatura)
