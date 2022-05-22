@@ -10,7 +10,7 @@ João Victor Ferreira Pimenta
 | Pré-condições | Ter os planos de mudanças do cardápio |
 | Pós-condições | Mudança efetiva do cardápio |
 | Pontos de inclusão | Não há |
-| Pontos de exclusão | Não há |
+| Pontos de extensão | Não há |
 ***
 **Fluxo Principal**
 
