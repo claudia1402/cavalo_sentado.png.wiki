@@ -13,7 +13,7 @@ Classe abstrata que detém os atributos base das classes filhas Cliente, Atenden
 Classe que herda atributos da classe Pessoa.
 | Métodos | Descrição |
 | --- | --- |
-| pagamento(valor, total) | Realiza o pagamento do valor total de uma determinada forma, seja cartão de crédito, débito, dinheiro ou PIX|
+| pagamento(total, forma) | Realiza o pagamento do valor total de uma determinada forma, seja cartão de crédito, débito, dinheiro ou PIX|
 
 ## Classe Pedido
 Classe referente aos pedidos que um Cliente pode fazer e só existe caso haja Alimentos constituindo-a. Ela informa em qual sala aquele Pedido foi efetuado e o valor total do mesmo; além de ter acesso ao Nome do Cliente e seu CPF.
