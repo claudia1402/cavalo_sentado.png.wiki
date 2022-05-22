@@ -13,7 +13,7 @@ Nome: Joyce Cui
 | Pré-condições | Acesso ao Cardápio  |
 | Pós-condições | Confirmação de Preparo |
 | Pontos de inclusão | Não há |
-| Pontos de exclusão | Não há |
+| Pontos de extensão | Não há |
 
 ***
 ### **Fluxo Principal**
