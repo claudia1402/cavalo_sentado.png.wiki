@@ -10,7 +10,7 @@ By: Ryan Marco Andrade dos Santos
 | Pré-condições | Acesso ao catálogo de músicas. |
 | Pós-condições | Lista de reprodução atualizada com a Máquina tocando as músicas em ordem. |
 | Pontos de inclusão | Não há |
-| Pontos de exclusão | Não há |
+| Pontos de extensão | Não há |
 
 ***
 ## Fluxo Principal
