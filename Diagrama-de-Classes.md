@@ -47,7 +47,7 @@ Classe solicitada por Cliente que descreve as músicas disponíveis para escolha
 Herda atributos de Pessoa e é responsável por atender o Cliente.
 
 ## Classe Gerente
-Herda atributos de Pessoa e é responsável por administrar Reserva. Possui métodos de acesso à Reserva e pode alterá-la. 
+Herda atributos de Pessoa e é responsável por administrar Reserva.
 
 ## Classe Reserva
 Classe feita pelo Cliente que representa o agendamento de alguma Sala. Esta classe não pode existir sem a presença de uma Sala definida a ela.
