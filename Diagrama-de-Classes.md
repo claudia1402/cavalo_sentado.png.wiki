@@ -1,5 +1,5 @@
 # Diagrama de Classes de Domínio
-![image](https://user-images.githubusercontent.com/74517849/169722644-db9bcbb7-37b4-404f-9290-5db344041169.png)
+![image](https://user-images.githubusercontent.com/74517849/169722771-26813fde-24b8-4dde-8a97-07e443b5dfcc.png)
 # Dicionário
 
 ## Classe Pessoa
