@@ -30,7 +30,7 @@ Classe contida em Pedido que descreve do que será constituído o Pedido. Nela h
 | Estoque | Quantidade de determinado alimento em estoque |
 
 ## Classe ItemPedido
-Classe associativa da relação entre Pedido e Alimento que descreve as especificações para cada Alimento distinto pedido.
+Classe associativa da relação entre Pedido e Alimento que descreve as especificações para cada item solicitado.
 | Atributos | Descrição |
 | --- | --- |
 | Quantidade| Indica número de itens pedidos |
