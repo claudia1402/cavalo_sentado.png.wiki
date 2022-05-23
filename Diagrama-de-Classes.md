@@ -12,6 +12,12 @@ Classe abstrata que detém os atributos base das classes filhas Cliente, Atenden
 ## Classe Cliente
 Classe que herda atributos da classe Pessoa.
 
+## Classe Atendente
+Herda atributos de Pessoa e é responsável por atender o Cliente.
+
+## Classe Gerente
+Herda atributos de Pessoa e é responsável por administrar Reserva.
+
 ## Classe Pedido
 Classe referente aos pedidos que um Cliente pode fazer e só existe caso haja Alimentos constituindo-a. Ela informa em qual sala aquele Pedido foi efetuado e o valor total do mesmo; além de ter acesso ao Nome do Cliente e seu CPF.
 | Atributos | Descrição |
@@ -42,12 +48,6 @@ Classe solicitada por Cliente que descreve as músicas disponíveis para escolha
 | Duração | O tempo que será apresentado no Catálogo de Músicas |
 | Artista | O nome do artista que estará amostra no Catálogo de Músicas|
 | Gênero | De qual estilo musical a música pertence; servirá para filtragem de música pelo gênero |
-
-## Classe Atendente
-Herda atributos de Pessoa e é responsável por atender o Cliente.
-
-## Classe Gerente
-Herda atributos de Pessoa e é responsável por administrar Reserva.
 
 ## Classe Reserva
 Classe feita pelo Cliente que representa o agendamento de alguma Sala. Esta classe não pode existir sem a presença de uma Sala definida a ela.
