@@ -6,7 +6,7 @@
 | Joyce Cui |
 | Ryan Marco Andrade dos Santos | 
 
-![image](https://user-images.githubusercontent.com/74800062/169879518-3248514b-8f9e-4428-9726-3445395c4591.png)
+![image](https://user-images.githubusercontent.com/74800062/169880762-9a663525-a920-455a-a3d0-6d5969e382f1.png)
 # Dicionário
 
 ## Classe Pessoa
