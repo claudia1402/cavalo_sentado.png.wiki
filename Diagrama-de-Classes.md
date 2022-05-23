@@ -11,9 +11,6 @@ Classe abstrata que detém os atributos base das classes filhas Cliente, Atenden
 
 ## Classe Cliente
 Classe que herda atributos da classe Pessoa.
-| Métodos | Descrição |
-| --- | --- |
-| pagamento(total, forma) | Realiza o pagamento do valor total de uma determinada forma, seja cartão de crédito, débito, dinheiro ou PIX|
 
 ## Classe Pedido
 Classe referente aos pedidos que um Cliente pode fazer e só existe caso haja Alimentos constituindo-a. Ela informa em qual sala aquele Pedido foi efetuado e o valor total do mesmo; além de ter acesso ao Nome do Cliente e seu CPF.
@@ -36,10 +33,6 @@ Classe associativa da relação entre Pedido e Alimento que descreve as especifi
 | Quantidade| Indica número de itens pedidos |
 | Preço | Quanto determinado alimento custa |
 
-| Métodos | Descrição |
-| --- | --- |
-| calcula_total(quantidade,preço) | Calcula o preço total de um conjunto de Alimentos semelhantes  |
-
 ## Classe Música
 Classe solicitada por Cliente que descreve as músicas disponíveis para escolha no Cavalokê
 | Atributos | Descrição |
@@ -54,11 +47,7 @@ Classe solicitada por Cliente que descreve as músicas disponíveis para escolha
 Herda atributos de Pessoa e é responsável por atender o Cliente.
 
 ## Classe Gerente
-Herda atributos de Pessoa e é responsável por administrar Reserva. Possui métodos de acesso à Reserva e pode alterá-la.
-| Métodos | Descrição |
-| --- | --- |
-| cancela_reserva() | Método público que permite o Gerente excluir um objeto de Reserva |
-| remarca_reserva() | Método público que permite o Gerente alterar o dia e o horário de uma determinada Reserva |
+Herda atributos de Pessoa e é responsável por administrar Reserva. Possui métodos de acesso à Reserva e pode alterá-la. 
 
 ## Classe Reserva
 Classe feita pelo Cliente que representa o agendamento de alguma Sala. Esta classe não pode existir sem a presença de uma Sala definida a ela.
@@ -66,11 +55,6 @@ Classe feita pelo Cliente que representa o agendamento de alguma Sala. Esta clas
 | --- | --- |
 | Dia | Dita o dia de ocupação da Sala |
 | Horário | Dita o horário de ocupação da Sala |
-
-| Métodos | Descrição |
-| --- | --- |
-| altera_dia() | Método que permite acesso e modificação do atributo Dia |
-| altera_horário() | Método que permite acesso e modificação do atributo Horário |
 
 ## Classe Sala
 É contida na Reserva e pode possuir várias delas.
