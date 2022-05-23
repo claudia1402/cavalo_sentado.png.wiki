@@ -12,6 +12,4 @@ By: Ryan Marco Andrade dos Santos
 ### Estudo estatística especifico
 ![image](https://user-images.githubusercontent.com/82891214/169674519-58371882-1112-48a6-bb02-4ad1dcb471cb.png)
 
-### Bloqueio de acesso
-![image](https://user-images.githubusercontent.com/82891214/169674534-be9f7162-d20a-4e5a-bad5-3ead235f840d.png)
 
