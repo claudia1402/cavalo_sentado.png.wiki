@@ -1,4 +1,11 @@
 # Diagrama de Classes de Domínio
+| Nome | TIA |
+| --- | --- |
+| Claudia Fiorentino Andrade | 42005302 |
+| João Victor Ferreira Pimenta | 42005876 |
+| Joyce Cui | 42017157 |
+| Ryan Marco Andrade dos Santos | 42080223 |
+
 ![image](https://user-images.githubusercontent.com/74517849/169722771-26813fde-24b8-4dde-8a97-07e443b5dfcc.png)
 # Dicionário
 
