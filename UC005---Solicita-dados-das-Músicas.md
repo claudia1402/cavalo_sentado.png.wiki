@@ -40,9 +40,9 @@ Fluxo Alternativo 2 - Passo 3 - Deseja-se um determinado estudo estatístico
 >|  | 5. Retorna ao passo 3 |
 
 Fluxo Alternativo 3 - Passo 3 - Deseja-se exportar os dados para um determinado tipo de arquivo
-| Ações do Autor | Ações do Sistema |
-| --- | --- |
-| 3. Solicita exportação dos dados | 4. Apresenta as opções disponíveis de exportação |
-| 4. Seleciona a opção desejada |  |
-| 5. Digita o nome do arquivo | 6. Gera o arquivo desejado com os dados que estão sendo apresentados na tela |
-|  | 7. Envia o arquivo gerado para o e-mail cadastrado do Gerente |
+>| Ações do Autor | Ações do Sistema |
+>| --- | --- |
+>| 3. Solicita exportação dos dados | 4. Apresenta as opções disponíveis de exportação |
+>| 4. Seleciona a opção desejada |  |
+>| 5. Digita o nome do arquivo | 6. Gera o arquivo desejado com os dados que estão sendo apresentados na tela |
+>|  | 7. Envia o arquivo gerado para o e-mail cadastrado do Gerente |
