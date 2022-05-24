@@ -26,7 +26,7 @@ Herda atributos de Pessoa e é responsável por atender o Cliente.
 Herda atributos de Pessoa e é responsável por administrar Reserva.
 
 ## Classe Pedido
-Classe referente aos pedidos que um Cliente pode fazer e só existe caso haja Alimentos constituindo-a. Ela informa em qual sala aquele Pedido foi efetuado e o valor total do mesmo; além de ter acesso ao Nome do Cliente e seu CPF.
+Classe referente aos pedidos que um Cliente pode fazer e só existe caso haja Alimentos constituindo-a. Ela informa o valor total do Pedido; além de ter acesso ao Nome do Cliente e seu CPF.
 | Atributos | Descrição |
 | --- | --- |
 | Total | Valor total do pedido |
