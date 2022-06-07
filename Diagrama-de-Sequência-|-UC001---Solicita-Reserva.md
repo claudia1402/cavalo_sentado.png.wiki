@@ -1,1 +1,2 @@
-Diagrama de sequência
+Claudia Fiorentino Andrade
+
