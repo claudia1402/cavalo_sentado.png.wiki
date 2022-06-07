@@ -25,3 +25,6 @@
 * [Protótipo | UC004 Atualiza Playlist](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC004-Atualiza-Playlist)
 * [Protótipo | UC005 Solicita dados das Músicas](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC005-Solicita-dados-das-Músicas)
 * [Protótipo | UC006 Controle de Fatura](https://github.com/claudia1402/cavalo_sentado.png/wiki/Protótipo-%7C-UC006-Controle-de-Fatura)
+
+**Diagramas de Sequência**
+*[Diagrama de Sequência | UC001 Solicite Reserva](https://github.com/claudia1402/cavalo_sentado.png/wiki/Diagrama-de-Sequência-%7C-UC001---Solicita-Reserva)
