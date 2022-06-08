@@ -29,3 +29,4 @@
 **Diagramas de Sequência**
 * [Diagrama de Sequência | UC001 Solicita Reserva](https://github.com/claudia1402/cavalo_sentado.png/wiki/Diagrama-de-Sequência-%7C-UC001---Solicita-Reserva)
 * [Diagrama de Sequência | UC003 Faz Pedido](https://github.com/claudia1402/cavalo_sentado.png/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003---Faz-Pedido)
+* [Diagrama de Sequência | UC006 Controle de Fatura] (https://github.com/claudia1402/cavalo_sentado.png/wiki/Diagrama-de-Sequência-%7C-UC006-Controle-de-Fatura)
